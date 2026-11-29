@@ -1,5 +1,15 @@
-## HTML, CSS portfolio version for better reach.
+# Personal Portfolio Website
 
-### My personal portfolio website showcasing my experience, technical skills, projects, and professional journey as a Software Engineer specializing in frontend development.
+A personal portfolio showcasing my professional experience, technical skills, projects, and career journey as a Software Engineer specializing in frontend development.
 
-### Live Portfolio - <https://portfolio.akrhub.co/>
+### Tech Stack
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Version Control:** Git, GitHub
+- **Deployment & CI/CD:** Vercel
+
+### CI/CD & Deployment
+- Integrated Vercel CI/CD to automatically generate deployment previews for every pull request.
+- Enabled automated build and preview deployments before merging changes, allowing validation prior to production releases.
+
+### Live Portfolio
+[https://portfolio.akrhub.co/](https://portfolio.akrhub.co/)
